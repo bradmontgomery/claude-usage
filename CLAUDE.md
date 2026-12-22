@@ -5,14 +5,14 @@ Guidance for Claude Code when working in this repository.
 ```sh
 make build        # debug build (both binaries)
 make release      # optimized release build
-make run          # cargo run claude-usage (append -- <flags> for CLI args)
+make run          # cargo run, without CLI flags
 make check        # fast compile check without producing a binary
 make install      # release build + copy both binaries to ~/.local/bin
 make install-hook # install + register the SessionEnd hook in ~/.claude/settings.json
 make clean        # remove target/
 ```
 
-Pass CLI flags via `cargo run -- --days 7 --chart tokens` or `make run -- --days 7`.
+Pass CLI flags via `cargo run -- --days 7 --chart tokens`.
 
 ## Architecture
 
